@@ -1,0 +1,12 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/*.log
+outputs/*.csv
+pretrained/*.pkl
+pretrained/*.keras
+pretrained/bert_model/
+pretrained/*.json
+.DS_Store

@@ -1,0 +1,43 @@
+# ============================================================
+# AI-Driven Emotion Detection & Personalized Learning Support
+# Core dependencies
+# ============================================================
+
+# --- Web application ---
+streamlit>=1.36.0
+
+# --- Data handling ---
+pandas>=2.2.0
+numpy>=1.26.0
+
+# --- Classical ML (always required, powers the "Classical" model card) ---
+scikit-learn>=1.4.0
+joblib>=1.4.0
+
+# --- Deep learning: BiLSTM (optional but recommended) ---
+tensorflow>=2.16.0
+keras>=3.0.0
+
+# --- Deep learning: BERT (optional, GPU recommended) ---
+torch>=2.2.0
+transformers>=4.40.0
+
+# --- NLP preprocessing ---
+nltk>=3.8.1
+
+# --- Visualization ---
+plotly>=5.20.0
+matplotlib>=3.8.0
+
+# --- Generative AI ---
+google-generativeai>=0.5.0
+
+# --- Configuration / environment ---
+python-dotenv>=1.0.1
+
+# --- Testing ---
+pytest>=8.1.0
+pytest-mock>=3.14.0
+
+# --- Utilities ---
+tqdm>=4.66.0
